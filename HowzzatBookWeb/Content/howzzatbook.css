@@ -1,0 +1,274 @@
+﻿body {
+    background-color: #333;
+    color: #ffffff;
+}
+
+.dialog-background{
+    background: none repeat scroll 0 0 rgba(64, 64, 64, 0.50);
+    height: 100%;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+.dialog-loading-wrapper {
+    background: none repeat scroll 0 0;
+    border: 0 none;
+    height: 64px;
+    left: 50%;
+    margin-left: -50px;
+    margin-top: -50px;
+    position: fixed;
+    top: 50%;
+    width: 64px;
+    z-index: 9999999;
+}
+.dialog-loading-icon {
+    border-radius: 13px;
+    display: block;
+    height: 64px;
+    line-height: 100px;
+    margin: 0;
+    padding: 1px;
+    text-align: center;
+    width: 64px;
+    background-image: url('../Images/loader.GIF');
+}
+
+.row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.bottom-offset-small {
+    margin-bottom: 20px;
+}
+
+.bottom-offset-mini {
+    margin-bottom: 10px;
+}
+
+.top-offset-mini {
+    margin-top: 10px;
+}
+
+.top-offset-small {
+    margin-top: 20px;
+}
+
+.padding-left-zero {
+    padding-left: 0;
+}
+
+.padding-right-zero {
+    padding-right: 0;
+}
+
+.padding-left-right-zero {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.icon-container {
+    max-width: 150px;
+}
+
+.app-icon {
+    max-width: 150px;
+}
+
+.app-title {
+    margin-top: 10px;
+}
+
+.icon {
+    font-size: 72px;
+    color: #ffce00;
+}
+
+.icon-medium {
+    font-size: 18px;
+    color: #ffce00
+}
+
+.icon-small {
+    font-size: 16px;
+    color: #ffce00;
+    vertical-align: bottom;
+}
+
+.error {
+    font-size: 18px;
+}
+
+.book-title {
+    font-size: 18px;
+}
+
+.title {
+    font-size: 20px;
+}
+
+.input-top {
+    margin-bottom: 30px;
+}
+
+.input-bottom {
+    margin-top: 30px;
+}
+
+.input-group {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.item {
+    border-radius: 20px;
+    border-width: thin;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 210px;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+}
+
+.item:hover, .search-result:hover {
+    background-color: #707070;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.item:hover .glyphicon {
+    -webkit-transform: rotateY(360deg);
+    -moz-transform: rotateY(360deg);
+    -ms-transform: rotateY(360deg);
+    -o-transform: rotateY(360deg);
+    transform: rotateY(360deg);
+}
+
+.glyphicon {
+    -webkit-transition: 0.8s;
+    -moz-transition: 0.8s;
+    -ms-transition: 0.8s;
+    -o-transition: 0.8s;
+    transition: 0.8s;
+    -webkit-transform-style: preserve-3d;
+    -moz-transform-style: preserve-3d;
+    -ms-transform-style: preserve-3d;
+    -o-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+.selected {
+    border-style: outset;
+    background-color: #707070;
+}
+
+.outline {
+    border-style: solid;
+    border-color: #999999;
+}
+
+.width-100-pcnt {
+    width: 100%;
+}
+
+.text-default {
+    color: #fff;
+}
+
+.search-results {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.section-head {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.observation li {
+    list-style: disc;
+    margin-left: -25px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.histoFullBar {
+    background-color: #f4f4cf;
+}
+
+.histoRatingBar {
+    background-color: #ffcc66;
+    height: 14px;
+    border: 0;
+}
+
+.histoCount {
+    padding-left: 10px;
+}
+
+.emphasize {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.highlighted-link {
+    background-color: #fff;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+@media only screen and (max-width : 768px) {
+    .app-icon {
+        width: 110px;
+    }
+}
+
+@media only screen and (max-width : 480px) {
+    .app-icon {
+        width: 80px;
+    }
+
+    .app-title {
+        margin-top: -10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 17px;
+    }
+}
+
+@media only screen and (max-width : 320px) {
+    .app-icon {
+        width: 70px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h4 {
+        font-size: 15px;
+    }
+
+    .book-title {
+        font-size: 16px;
+    }
+}

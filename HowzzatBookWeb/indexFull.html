@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html ng-app="howzzatbook">
+<head>
+    <title>Howzzat Book</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="keywords" content="Book Searching, Authors, Amazon Bestsellers, Book Reviews, Book Ratings, Amazon, Good Reads, GoodReads, Google, Google Books,  Library Thing, LibraryThing" />
+    <meta name="description" content="You can search books based on title or author or amazon bestsellers and see their ratings in various sites like Amazon, GoodReads, Google Books, and LibraryThing." />
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="Content/howzzatbook.css" rel="stylesheet" />
+</head>
+<body class="row">
+    <header>
+        <div class="row">
+            <div class="col-xs-3 icon-container">
+                <a href="/howzzatbook">
+                    <img class="app-icon" src="Images/HowzzatBook150x150.png" alt="app icon" />
+                </a>
+            </div>
+            <div class="app-title col-xs-9">
+                <h1>Howzzat Book</h1>
+                <h4>
+                    Book ratings from various sites
+                </h4>
+            </div>
+        </div>
+    </header>
+    <div loader class="dialog-background">
+        <div class="dialog-loading-wrapper">
+            <span class="dialog-loading-icon"></span>
+        </div>
+    </div>
+
+    <article ng-view></article>
+    <article>
+        <div class="col-xs-12">
+            <h4>About</h4>
+            <div class="row">
+                <p>The search feature tries to simulate the results from Amazon and Google Books but does not guarantee the same response as on the website. Most reviews obtained are real-time, however there may be a few discrepancies. The results of the search or the reviews are to be used only for informational purpose and neither this application nor the developer of this application is responsible for the content of the result.</p>
+                <p>
+                    <a href="http://www.arunmahendrakar.com" class="highlighted-link">Photography & Eye</a>
+                </p>
+            </div>
+        </div>
+    </article>
+    <script src="Scripts/jquery-1.9.1.js"></script>
+    <script src="Scripts/angular.js"></script>
+    <script src="Scripts/angular-route.js"></script>
+    <script src="Scripts/angular-resource.js"></script>
+    <script src="Scripts/angular-touch.js"></script>
+    <script src="Scripts/angular-cookies.js"></script>
+    <script src="Scripts/app/controllers.js"></script>
+    <script src="Scripts/app/services.js"></script>
+    <script src="Scripts/app/directives.js"></script>
+</body>
+
+</html>

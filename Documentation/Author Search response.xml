@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <SearchBooksByAuthorResponse xmlns="http://tempuri.org/">
+      <SearchBooksByAuthorResult xmlns:a="http://schemas.datacontract.org/2004/07/BookModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:MatchingBookTitles>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345539435&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=AjrWOCH7PiK2VIpKJoo1D%2FZBoTUtN%2BYJ7e9q4tjrgzU%3D</a:CustomerReviewUrl>
+            <a:Description>
+              RETURNING TO TELEVISION AS AN ALL-NEW MINISERIES ON FOX
+
+              Cosmos is one of the bestselling science books of all time. In clear-eyed prose, Sagan reveals a jewel-like blue world inhabited by a life form that is just beginning to discover its own identity and to venture into the vast ocean of space. Featuring a new Introduction by Sagan’s collaborator, Ann Druyan, full color illustrations, and a new Foreword by astrophysicist Neil deGrasse Tyson, Cosmos retraces the fourteen billion years of cosmic evolution that have transformed matter into consciousness, exploring such topics as the origin of life, the human brain, Egyptian hieroglyphics, spacecraft missions, the death of the Sun, the evolution of galaxies, and the forces and individuals who helped to shape modern science.
+
+              Praise for Cosmos
+               
+              “Magnificent . . . With a lyrical literary style, and a range that touches almost all aspects of human knowledge, Cosmos often seems too good to be true.”—The Plain Dealer
+               
+              “Sagan is an astronomer with one eye on the stars, another on history, and a third—his mind’s—on the human condition.”—Newsday
+               
+              “Brilliant in its scope and provocative in its suggestions . . . shimmers with a sense of wonder.”—The Miami Herald
+               
+              “Sagan dazzles the mind with the miracle of our survival, framed by the stately galaxies of space.”—Cosmopolitan
+               
+              “Enticing . . . iridescent . . . imaginatively illustrated.”—The New York Times Book Review
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Cosmos-Carl-Sagan/dp/0345539435%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345539435</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Cosmos - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/514WI52JSlL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345539435</a:Isbn>
+            <a:NumberOfPages>432</a:NumberOfPages>
+            <a:PublicationDate>10 Dec 2013</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+              <b:string>Ann Druyan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345409469&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=sArnTvWvbb8zqVLQtHpmx1Yx5T41MzxN5jLQjxbncUg%3D</a:CustomerReviewUrl>
+            <a:Description>
+              "A glorious book . . . A spirited defense of science . . . From the first page to the last, this book is a manifesto for clear thought."
+
+              *Los Angeles Times
+
+
+
+              "POWERFUL . . . A stirring defense of informed rationality. . . Rich in surprising information and beautiful writing."
+
+              *The Washington Post Book World
+
+
+
+              How can we make intelligent decisions about our increasingly technology-driven lives if we don't understand the difference between the myths of pseudoscience and the testable hypotheses of science? Pulitzer Prize-winning author and distinguished astronomer Carl Sagan argues that scientific thinking is critical not only to the pursuit of truth but to the very well-being of our democratic institutions.
+
+
+
+              Casting a wide net through history and culture, Sagan examines and authoritatively debunks such celebrated fallacies of the past as witchcraft, faith healing, demons, and UFOs. And yet, disturbingly, in today's so-called information age, pseudoscience is burgeoning with stories of alien abduction, channeling past lives, and communal hallucinations commanding growing attention and respect. As Sagan demonstrates with lucid eloquence, the siren song of unreason is not just a cultural wrong turn but a dangerous plunge into darkness that threatens our most basic freedoms.
+
+
+
+              "COMPELLING."
+
+              *USA Today
+
+
+
+              "A clear vision of what good science means and why it makes a difference. . . . A testimonial to the power of science and a warning of the dangers of unrestrained credulity."
+
+              *The Sciences
+
+
+
+              "PASSIONATE."
+
+              *San Francisco Examiner-Chronicle
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Demon-Haunted-World-Science-Candle/dp/0345409469%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345409469</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Demon-Haunted Wo - Carl Sagan, Ann Druyan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/519oGbGHO5L._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345409469</a:Isbn>
+            <a:NumberOfPages>457</a:NumberOfPages>
+            <a:PublicationDate>25 Feb 1997</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>The Demon-Haunted World: Science as a Candle in the Dark</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345376595&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=xuB%2BEDt2Y9Sqr%2BdRwdnk4u%2FleE1H00g3%2FL2l4HmQ6aY%3D</a:CustomerReviewUrl>
+            <a:Description>
+              "FASCINATING . . . MEMORABLE . . . REVEALING . . . PERHAPS THE BEST OF CARL SAGAN'S BOOKS."
+              --The Washington Post Book World (front page review)
+
+              In Cosmos, the late astronomer Carl Sagan cast his gaze over the magnificent mystery of the Universe and made it accessible to millions of people around the world. Now in this stunning sequel, Carl Sagan completes his revolutionary journey through space and time.
+
+              Future generations will look back on our epoch as the time when the human race finally broke into a radically new frontier--space. In Pale Blue Dot Sagan traces the spellbinding history of our launch into the cosmos and assesses the future that looms before us as we move out into our own solar system and on to distant galaxies beyond. The exploration and eventual settlement of other worlds is neither a fantasy nor luxury, insists Sagan, but rather a necessary condition for the survival of the human race.
+
+              "TAKES READERS FAR BEYOND Cosmos . . . Sagan sees humanity's future in the stars."
+              --Chicago Tribune
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Pale-Blue-Dot-Vision-Future/dp/0345376595%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345376595</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Pale Blue Dot: A Vis - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/518xPlisLzL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345376595</a:Isbn>
+            <a:NumberOfPages>384</a:NumberOfPages>
+            <a:PublicationDate>08 Sep 1997</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>Pale Blue Dot: A Vision of the Human Future in Space</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0671004107&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=cONws8Gl0HimuzxrLccftdeEZ6YMifpE6GO3YAIMOGY%3D</a:CustomerReviewUrl>
+            <a:Description>In December, 1999, a multinational team journeys out to the stars, to the most awesome encounter in human history. Who -- or what -- is out there? In Cosmos, Carl Sagan explained the universe. In Contact, he predicts its future -- and our own.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Contact-Carl-Sagan/dp/0671004107%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0671004107</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Contact - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/41GIMdnaHXL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0671004107</a:Isbn>
+            <a:NumberOfPages>448</a:NumberOfPages>
+            <a:PublicationDate>01 Jul 1997</a:PublicationDate>
+            <a:Publisher>Pocket Books</a:Publisher>
+            <a:Title>Contact</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345346297&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=SjhFwPEcEpKEZOOWU0JOTVoSKYQcmcliRbozXeLb25k%3D</a:CustomerReviewUrl>
+            <a:Description>
+              Dr. Carl Sagan takes us on a great reading adventure, offering his vivid and startling insight into the brain of man and beast, the origin of human intelligence, the function of our most haunting legends--and their amazing links to recent discoveries.
+              "A history of the human brain from the big bang, fifteen billion years ago, to the day before yesterday...It's a delight."
+              THE NEW YORK TIMES
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Dragons-Eden-Speculations-Intelligence/dp/0345346297%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345346297</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Dragons of Eden: - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51lAbUXdeaL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345346297</a:Isbn>
+            <a:NumberOfPages>288</a:NumberOfPages>
+            <a:PublicationDate>12 Dec 1986</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>The Dragons of Eden: Speculations on the Evolution of Human Intelligence</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0143112627&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=5J7yCFmUAwqdhNdlns71hxbXLiTBKD2L%2Ft7PIDZhPE8%3D</a:CustomerReviewUrl>
+            <a:Description>
+              Carl Sagan's prophetic vision of the tragic resurgence of fundamentalism and the hope-filled potential of the next great development in human spirituality
+
+              The late great astronomer and astrophysicist describes his personal search to understand the nature of the sacred in the vastness of the cosmos. Exhibiting a breadth of intellect nothing short of astounding, Sagan presents his views on a wide range of topics, including the likelihood of intelligent life on other planets, creationism and so-called intelligent design, and a new concept of science as "informed worship." Originally presented at the centennial celebration of the famous Gifford Lectures in Scotland in 1985 but never published, this book offers a unique encounter with one of the most remarkable minds of the twentieth century.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Varieties-Scientific-Experience-Personal/dp/0143112627%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0143112627</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Varieties of Sci - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/41Ks6lnAdkL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0143112627</a:Isbn>
+            <a:NumberOfPages>304</a:NumberOfPages>
+            <a:PublicationDate>06 Nov 2007</a:PublicationDate>
+            <a:Publisher>Penguin Books</a:Publisher>
+            <a:Title>The Varieties of Scientific Experience: A Personal View of the Search for God</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345379187&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=ERB163h%2BZx8WpPUTDnthmRB9mhUWrEhXh956e5Lln6g%3D</a:CustomerReviewUrl>
+            <a:Description>In the final book of his astonishing career, Carl Sagan brilliantly examines the burning questions of our lives, our world, and the universe around us. These luminous, entertaining essays travel both the vastness of the cosmos and the intimacy of the human mind, posing such fascinating questions as how did the universe originate and how will it end, and how can we meld science and compassion to meet the challenges of the coming century? Here, too, is a rare, private glimpse of Sagan's thoughts about love, death, and God as he struggled with fatal disease. Ever forward-looking and vibrant with the sparkle of his unquenchable curiosity, Billions &amp; Billions is a testament to one of the great scientific minds of our day.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Billions-Thoughts-Death-Brink-Millennium/dp/0345379187%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345379187</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Billions &amp; Billions: - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51qvnrZC3sL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345379187</a:Isbn>
+            <a:NumberOfPages>320</a:NumberOfPages>
+            <a:PublicationDate>12 May 1998</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>Billions &amp; Billions: Thoughts on Life and Death at the Brink of the Millennium</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Stephen W. Hawking</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=055305340X&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=B6wV7uz64GxxtAsmVImXF8AZgKvWKlsxWJz4qRLPO3A%3D</a:CustomerReviewUrl>
+            <a:Description>Stephen Hawking has earned a reputation as the most brilliant theoretical physicist since Einstein. In this landmark volume, Professor Hawking shares his blazing intellect with nonscientists everywhere, guiding us expertly to confront the supreme questions of the nature of time and the universe. Was there a beginning of time? Will there be an end? Is the universe infinite or does it have boundaries? From Galileo and Newton to modern astrophysics, from the breathtakingly cast to the extraordinarily tiny, Professor Hawking leads us on an exhilarating journey to distant galaxies, black holes, alternate dimensions--as close as man has ever ventured to the mind of God. From the vantage point of the wheelchair from which he has spent more than twenty years trapped by Lou Gehrig's disease, Stephen Hawking has transformed our view of the universe. Cogently explained, passionately revealed, A Brief History of Time is the story of the ultimate quest for knowledge: the ongoing search for the tantalizing secrets at the heart of time and space.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Brief-History-Time-Black-Holes/dp/055305340X%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D055305340X</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>A Brief History of T - Stephen W. Hawking</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/71HADMSE3JL._SL160_.gif</a:ImageUrl>
+            <a:Isbn>055305340X</a:Isbn>
+            <a:NumberOfPages>198</a:NumberOfPages>
+            <a:PublicationDate>01 Mar 1988</a:PublicationDate>
+            <a:Publisher>Bantam</a:Publisher>
+            <a:Title>A Brief History of Time: From the Big Bang to Black Holes</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+              <b:string>Ann Druyan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345384725&amp;atag=bookreview02a-20&amp;exp=2015-08-20T15%3A11%3A35Z&amp;v=2&amp;sig=toVsp043y0Q0grFeZ2X%2BhxYaDmly186A9Lh8vSMMlog%3D</a:CustomerReviewUrl>
+            <a:Description>
+              "Dazzling...A feast. Absorbing and elegantly written, it tells of theorigins of life on earth, describes its variety and charaacter, and culminates in a discussion of human nature and teh complex traces ofhumankind's evolutionary past...It is an amazing story masterfully told."
+              FINANCIAL TIMES (LONDON)
+              World renowned scientist Carl Sagan and acclaimed author Ann Druyan have written a ROOTS for the human species, a lucid and riveting account of how humans got to be the way we are. It shows with humor and drama that many of our key traits--self-awareness, technology, family ties, submission to authority, hatred for those a little different from ourselves, reason, and ethics--are rooted in the deep past, and illuminated by our kinship with other animals. Astonishing in its scope, brilliant in its insights, and an absolutely compelling read, SHADOWS OF FORGOTTEN ANCESTORS is a triumph of popular science.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Shadows-Forgotten-Ancestors-Carl-Sagan/dp/0345384725%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345384725</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Shadows of Forgotten - Carl Sagan, Ann Druyan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51p8cFkVFSL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345384725</a:Isbn>
+            <a:NumberOfPages>528</a:NumberOfPages>
+            <a:PublicationDate>07 Sep 1993</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>Shadows of Forgotten Ancestors</a:Title>
+          </a:Book>
+        </a:MatchingBookTitles>
+      </SearchBooksByAuthorResult>
+    </SearchBooksByAuthorResponse>
+  </s:Body>
+</s:Envelope>

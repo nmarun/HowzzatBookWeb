@@ -1,0 +1,193 @@
+{
+  "ExtensionData": {
+    
+  },
+  "MatchingBookTitles": [
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Jon Galloway",
+        "Brad Wilson",
+        "K. Scott Allen",
+        "David Matson"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1118794753\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=F9WtqdygOvXVrfiiXSor1T%2B9msBQubNU0jSip5Hx6bA%3D",
+      "Description": "ASP.NET MVC insiders cover the latest updates to the technology in this popular Wrox reference MVC 5 is the newest update to the popular Microsoft technology that enables you to build dynamic, data-driven websites. Like previous versions, this guide shows you step-by-step techniques on using MVC to best advantage, with plenty of practical tutorials to illustrate the concepts. It covers controllers, views, and models; forms and HTML helpers; data annotation and validation; membership, authorization, and security. MVC 5, the latest version of MVC, adds sophisticated features such as single page applications, mobile optimization, and adaptive rendering  A team of top Microsoft MVP experts, along with visionaries in the field, provide practical advice on basic and advanced MVC topics  Covers controllers, views, models, forms, data annotations, authorization and security, Ajax, routing, ASP.NET web API, dependency injection, unit testing, real-world application, and much more Professional ASP.NET MVC 5  is the comprehensive resource you need to make the best use of the updated Model-View-Controller technology.",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Professional-ASP-NET-MVC-Jon-Galloway/dp/1118794753%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1118794753",
+      "DisplayTitle": "Professional ASP.NET - Jon Galloway, Brad Wilson, K. Scott Allen, David Matson",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51X34l5HpML._SL160_.jpg",
+      "Isbn": "1118794753",
+      "NumberOfPages": "624",
+      "PublicationDate": "04 Aug 2014",
+      "Publisher": "Wrox",
+      "Title": "Professional ASP.NET MVC 5"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Adam Freeman"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1430265299\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=PFUXj%2Fz6YB4gTlr%2Bwy7gVwl09%2FHdGBoCh8SYFcebaBk%3D",
+      "Description": "\n\n    The ASP.NET MVC 5 Framework is the latest evolution of Microsoft’s ASP.NET web platform. It provides a high-productivity programming model that promotes cleaner code architecture, test-driven development, and powerful extensibility, combined with all the benefits of ASP.NET.\n\nASP.NET MVC 5 contains a number of advances over previous versions, including the ability to define routes using C# attributes and the ability to override filters. The user experience of building MVC applications has also been substantially improved. The new, more tightly integrated, Visual Studio 2013 IDE has been created specifically with MVC application development in mind and provides a full suite of tools to improve development times and assist in reporting, debugging and deploying your code. \n\nThe popular Bootstrap JavaScript library has also now been included natively within MVC 5 providing you, the developer, with a wider range of multi-platform CSS and HTML5 options than ever before without the penalty of having to load-in third party libraries.\n\n         What you?ll learnGain a solid architectural understanding of ASP.NET MVC 5Explore the entire ASP.NET MVC Framework as a cohesive wholeLearn what\u0027s new in version 5 and how best to apply these new features to your own workSee how MVC and test-driven development work in actionCapitalize on your existing knowledge quickly and easily through comparison of features in classic ASP.NET to those in ASP.NET MVWho this book is for      \n\n     This book is for web developers with a basic knowledge of ASP.NET and C#who want, or need, to start using the new ASP.NET MVC 5 Framework.\n\n             Table of ContentsPart I: Introducing ASP.NET MVC 5\n\n  \n\n  1.  What\u0027s The Big Idea\n\n  2.  Your first MVC Application\n\n  3.  The MVC Pattern\n\n  4.  Essential Language Features\n\n  5. Working with Razor\n\n  6. Essential Tools for MVC\n\n  7. Sports Store: A Real Application\n\n  8. Sports Store: Navigation\n\n  9. Sports Store: Cart\n\n  10. Sports Store: Mobile\n\n  11. Sports Store: Admin\n\n  12. Sports Store: Security and Finishing Touches\n\n  13. Deployment\n\n  \n\n  Part II: ASP.NET MVC 5 In Detail\n\n  \n\n  14. Overview of MVC5 Projects\n\n  15. URL Routing\n\n  16. Advanced Routing Features\n\n  17. Controllers and Actions\n\n  18. Filters\n\n  19. Controllers Extensibility\n\n  20. Views\n\n  21. Helper Methods\n\n  22. Templated Helper Methods\n\n  23. URL and Ajax Helper Meothods\n\n  24. Model Binding\n\n  25. Model Validation\n\n  26. Bundles\n\n  27. WebAPI and Single Page Applications\n\n",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Pro-ASP-NET-Experts-Voice-ASP-Net/dp/1430265299%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1430265299",
+      "DisplayTitle": "Pro ASP.NET MVC 5 (E - Adam Freeman",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51kyXlX2Z8L._SL160_.jpg",
+      "Isbn": "1430265299",
+      "NumberOfPages": "832",
+      "PublicationDate": "20 Dec 2013",
+      "Publisher": "Apress",
+      "Title": "Pro ASP.NET MVC 5 (Expert\u0027s Voice in ASP.Net)"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Mary Delamater",
+        "Anne Boehm"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1890774758\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=FtUDeACr%2BaJR34oyMliE3KJUAqH5%2B%2FsFg1Wz39YHfxI%3D",
+      "Description": "\n\nIf you know the basics of C#, you\u0027re ready to learn to develop server-side web applications with ASP.NET...and that\u0027s where this book comes in: Section 1 presents a quick-start course on ASP.NET Web Forms, Visual Studio tools, and the role of HTML5/CSS3...a course that works both for beginners and for experienced web developers who are new to ASP.NETSection 2 gives you the skills you need for every web application...like how to use the server controls, validate user entries, manage state, use master pages and themes, provide site navigation, and use friendly URLsSection 3 presents the skills you need for developing database-driven web sites at a professional level...including how to use SQL data sources, object data sources, and ASP.NET data controls like the GridView, DetailsView, FormView, and ListView controlsSection 4 covers skills that enhance your professionalism...like how to develop secure web pages, authorize and authenticate users, send email, control the use of the Back button, and deploy finished applicationsSection 5 takes you to the next level by showing you how to use ASP.NET Ajax, how to develop WCF and Web API services, and how ASP.NET MVC programming differs from Web Forms programming\n\nTo make it easier for you to master ASP.NET, you get complete web applications...including the web forms, the aspx code, and the C# code...that show you how each feature works in context. (You can download these for free from the Murach web site.) You get chapter exercises that let you practice your new skills. And you get Murach\u0027s distinctive \"paired-pages\" format that developers like because it saves both training and reference time.",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Murachs-ASP-NET-Programming-2012-Murach/dp/1890774758%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1890774758",
+      "DisplayTitle": "Murach\u0027s ASP.NET 4.5 - Mary Delamater, Anne Boehm",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51iUMy4w8oL._SL160_.jpg",
+      "Isbn": "1890774758",
+      "NumberOfPages": "856",
+      "PublicationDate": "07 Aug 2013",
+      "Publisher": "Mike Murach \u0026 Associates",
+      "Title": "Murach\u0027s ASP.NET 4.5 Web Programming with C# 2012 (Murach: Training \u0026 Reference)"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Imar Spaanjaars"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=111884677X\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=h4azzwvZ%2BafKX3dk5bMderRWVAs4B62hLwmQkD6NyZc%3D",
+      "Description": "Build your ASP.NET 4.5.1 skills with real-world instruction In this comprehensive guide to getting started with ASP.NET 4.5.1, best-selling author Imar Spaanjaars provides a firm foundation for coders new to ASP.NET and key insights for those not yet familiar with the important updates in the 4.5.1 release. Readers learn how to build full-featured ASP.NET websites using Visual Studio Express 2013 for Web, Microsoft\u0027s free development tool for ASP.NET web applications.  Beginning ASP.NET 4.5.1  guides you through the process of creating a fully functional, database-driven website, from creation of the most basic site structure all the way down to the successful deployment of the website to a production environment. Beginning ASP.NET 4.5.1: in C# and VB: Explains how to get started with ASP.NET 4.5.1, including an introduction to Microsoft\u0027s Visual Studio Express 2013 for Web Features helpful examples for designing websites with CSS and HTML and how to overcome common formatting problems  Shares techniques for managing server controls in ASP.N ET, including standard controls, HTML controls, and data controls  Provides real-world tips for creating consistent page layouts throughout your websites  Covers practical functionality issues like validating user input, sending e-mail from your website, and processing data at the server  Details what the ASP.NET state engine is and why it is important  Shows how to access and modify data in a SQL Server database  Includes coverage of jQuery, LINQ, and the entity framework  Explores measures to take for optimal security",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Beginning-ASP-NET-4-5-1-Wrox-Programmer/dp/111884677X%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D111884677X",
+      "DisplayTitle": "Beginning ASP.NET 4. - Imar Spaanjaars",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51Sx9VjzZ1L._SL160_.jpg",
+      "Isbn": "111884677X",
+      "NumberOfPages": "864",
+      "PublicationDate": "24 Mar 2014",
+      "Publisher": "Wrox",
+      "Title": "Beginning ASP.NET 4.5.1: in C# and VB (Wrox Programmer to Programmer)"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Jamie Kurtz",
+        "Brian Wortman"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1484201108\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=uvnMuR9Uv9xqueUcHbHUqu5l3AjZXPp%2FF8NMz5mmt4Q%3D",
+      "Description": "\n\nThe ASP.NET MVC Framework has always been a good platform on which to implement REST-based services, but the introduction of the ASP.NET Web API Framework raised the bar to a whole new level.\n\nNow in release version 2.1, the Web API Framework has evolved into a powerful and refreshingly usable platform. This concise book provides technical background and guidance that will enable you to best use the ASP.NET Web API 2 Framework to build world-class REST services.\n\nNew content in this edition includes:New capabilities in Web API 2 (currently version 2.1).Support for partial updates, or PATCH.API versioning.Support for legacy SOAP-based operations.How to handle non-resource APIs using RESTHow to best expose relationships between resourcesJSON Web Tokens, CORS, CSRF\n\nGet ready for authors Jamie Kurtz and Brian Wortman to take you from zero to REST service hero in no time at all. No prior experience with ASP.NET Web API is required; all Web API-related concepts are introduced from basic principles and developed to the point where you can use them in a production system. A good working knowledge of C# and the .NET Framework are the only prerequisites to best benefit from this book.What you’ll learnIntroduction to the REST architectureHow to design a REST APINew capabilities in ASP.NET Web API 2Understanding ASP.NET Web API controller activationAutomatic lifetime management for database connections and transactionsUsing NHibernate with ASP.NET Web APIEasily secure a REST service, using standards-based authentication and authorization and JSON Web TokensSupporting legacy SOAP callers with ASP.NET Web APIHow to expose relationships between resourcesSupporting partial resource updates under RESTWeb API versioningWho this book is for      \n\n     Intermediate level developers in .NET, REST, C#\n\n           Table of Contents1. ASP.NET as a Service Framework\n\n2. What is RESTful?\n\n3. Designing Our Sample REST API\n\n4. Building the Environment and Creating the Source Tree\n\n5. Controllers, Dependencies, and Managing the Database Unit of Work\n\n6. Securing the Service\n\n7. Dealing with Relationships, Partial Updates, and Other Complexities\n\n8. Leveraging new Web API Features to Simplify Your Code and Support Legacy Systems\n\n9. Putting It All Together",
+      "DirectLinkOnWebsite": "http://www.amazon.com/ASP-NET-Web-API-Building-Service/dp/1484201108%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1484201108",
+      "DisplayTitle": "ASP.NET Web API 2: B - Jamie Kurtz, Brian Wortman",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51S5ClCHxcL._SL160_.jpg",
+      "Isbn": "1484201108",
+      "NumberOfPages": "280",
+      "PublicationDate": "27 Jul 2014",
+      "Publisher": "Apress",
+      "Title": "ASP.NET Web API 2: Building a REST Service from Start to Finish"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Jamie Munro"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1491914394\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=uVdc1yI%2FVTAIKagMn8grJSmpfCGlgrhSRO%2BGvU0rvc8%3D",
+      "Description": "\n\nBring dynamic server-side web content and responsive web design together to build websites that work and display well on any resolution, desktop or mobile. With this practical book, you’ll learn how by combining the ASP.NET MVC server-side language, the Bootstrap front-end framework, and Knockout.js—the JavaScript implementation of the Model-View-ViewModel pattern.\n\nAuthor Jamie Munro introduces these and other related technologies by having you work with sophisticated web forms. At the end of the book, experienced and aspiring web developers alike will learn how to build a complete shopping cart that demonstrates how these technologies interact with each other in a sleek, dynamic, and responsive web application.Build well-organized, easy-to-maintain web applications by letting ASP.NET MVC 5, Bootstrap, and Knockout.js do the heavy liftingUse ASP.NET MVC 5 to build server-side web applications, interact with a database, and dynamically render HTMLCreate responsive views with Bootstrap that render on a variety of modern devices; you may never code with CSS againAdd Knockout.js to enhance responsive web design with snappy client-side interactions driven by your server-side web application",
+      "DirectLinkOnWebsite": "http://www.amazon.com/ASP-NET-MVC-Bootstrap-Knockout-js-Applications/dp/1491914394%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1491914394",
+      "DisplayTitle": "ASP.NET MVC 5 with B - Jamie Munro",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51YgXulEaNL._SL160_.jpg",
+      "Isbn": "1491914394",
+      "NumberOfPages": "278",
+      "PublicationDate": "31 May 2015",
+      "Publisher": "O\u0027Reilly Media",
+      "Title": "ASP.NET MVC 5 with Bootstrap and Knockout.js: Building Dynamic, Responsive Web Applications"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Mary Delamater",
+        "Anne Boehm"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1890774766\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=3NyNZTkbLNZVn5O6QGXX%2BbXVshiCzdD3f9fiBMdhoBM%3D",
+      "Description": "\n\nIf you know the basics of Visual Basic, you\u0027re ready to learn to develop server-side web applications with ASP.NET...and that\u0027s where this book comes in:Section 1 presents a quick-start course on ASP.NET Web Forms, Visual Studio tools, and the role of HTML5/CSS3...a course that works both for beginners and for experienced web developers who are new to ASP.NETSection 2 gives you the skills you need for every ASP.NET application you develop...like how to use the server controls, validate user entries, manage state, use master pages and themes, provide site navigation, and use friendly URLsSection 3 presents the skills you need for developing database-driven web sites at a professional level...including how to use SQL data sources, object data sources, and ASP.NET data controls like the GridView, DetailsView, FormView, and ListView controlsSection 4 covers skills that enhance your professionalism...like how to develop secure web pages, authorize and authenticate users, send email, control the use of the Back button, and deploy finished applicationsSection 5 takes you to the next level by showing you how to use ASP.NET Ajax, how to develop WCF and Web API services, and how ASP.NET MVC programming differs from Web Forms programming\n\nTo make it easier for you to master ASP.NET, you get complete web applications...including the web forms, the aspx code, and the VB code...that show you how each feature works in context. (You can download these for free from the Murach web site.) You get chapter exercises that let you practice your new skills. And you get Murach\u0027s distinctive \"paired-pages\" format that developers like because it saves both training and reference time.",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Murachs-ASP-NET-Programming-Training-Reference/dp/1890774766%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1890774766",
+      "DisplayTitle": "Murach\u0027s ASP.NET 4.5 - Mary Delamater, Anne Boehm",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51mbHJmCA5L._SL160_.jpg",
+      "Isbn": "1890774766",
+      "NumberOfPages": "824",
+      "PublicationDate": "09 Oct 2013",
+      "Publisher": "Mike Murach \u0026 Associates",
+      "Title": "Murach\u0027s ASP.NET 4.5 Web Programming with VB 2012 (Training \u0026 Reference)"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Imar Spaanjaars"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1118311809\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=6WqWGM%2FRJ5G0C22PrvJHyWYUreVAtUUQoQeFZYraXow%3D",
+      "Description": "The ultimate programming guide to ASP.NET 4.5, by popular author and Microsoft MVP Imar Spaanjaars Updated for ASP.NET 4.5, this introductory book is filled with helpful examples and contains a user-friendly, step-by-step format. Written by popular author and Microsoft ASP.NET MVP Imar Spaanjaars, this book walks you through ASP.NET, Microsoft\u0027s technology for building dynamically generated web pages. This edition retains the highly accessible approach to building the Planet Wrox website example, an online community site featuring product reviews, picture sharing, bonus content for registered users, and more. Contains the comprehensive guide to the latest technology additions to ASP.NET 4.5 Shows how to build basic ASP.NET web pages and configure their server Includes information on how to add features with pre-built server controls Reveals how to design pages and make them consistent Contains the information needed for getting user input and displaying data Beginning ASP.NET 4.5 in C# and VB  uses Spaanjaars\u0027s distinct writing style to put you at ease with learning ASP.NET 4.5.",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Beginning-ASP-NET-4-5-C-VB/dp/1118311809%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1118311809",
+      "DisplayTitle": "Beginning ASP.NET 4. - Imar Spaanjaars",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51FRv8-wxIL._SL160_.jpg",
+      "Isbn": "1118311809",
+      "NumberOfPages": "888",
+      "PublicationDate": "06 Nov 2012",
+      "Publisher": "Wrox",
+      "Title": "Beginning ASP.NET 4.5: in C# and VB"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "William Penberthy"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=0735677220\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=P90wcN9wlfOxFOL1bjpv%2BJAp65Ijx%2Bhm9z5jam02akE%3D",
+      "Description": "\n\nPrepare for Microsoft Exam 70-486—and help demonstrate your real-world mastery of developing ASP.NET MVC-based solutions. Designed for experienced developers ready to advance their status, Exam Ref focuses on the critical-thinking and decision-making acumen needed for success at the Microsoft Specialist level. \n\n Focus on the expertise measured by these objectives:  Design the application architecture Design the user experience Develop the user experience Troubleshoot and debug web applications Design and implement security  \n\n This Microsoft Exam Ref:   Organizes its coverage by exam objectives. Features strategic, what-if scenarios to challenge you.  ",
+      "DirectLinkOnWebsite": "http://www.amazon.com/Exam-70-486-Developing-ASP-NET-Applications/dp/0735677220%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0735677220",
+      "DisplayTitle": "Exam Ref 70-486 Deve - William Penberthy",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51csS8k8drL._SL160_.jpg",
+      "Isbn": "0735677220",
+      "NumberOfPages": "384",
+      "PublicationDate": "25 Sep 2013",
+      "Publisher": "Microsoft Press",
+      "Title": "Exam Ref 70-486 Developing ASP.NET MVC 4 Web Applications (MCSD)"
+    },
+    {
+      "ExtensionData": {
+        
+      },
+      "Authors": [
+        "Filip Wojcieszyn"
+      ],
+      "CustomerReviewUrl": "http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ\u0026alinkCode=sp1\u0026asin=1430259809\u0026atag=bookreview02a-20\u0026exp=2015-08-27T09%3A57%3A50Z\u0026v=2\u0026sig=H%2F8Pjp0vsUjB%2B9m3snN5zU4Ai3nqihtQNW4SBhmxlA4%3D",
+      "Description": "\n\nASP.NET Web API 2 Recipes provides you with the code to solve a full range of Web API problems and question marks that you might face when developing line-of-business applications. ASP.NET Web API 2 Recipes gives you an in-depth explanation for each of these scenarios and shows you how to use Web API with a vast array of .NET application development tools and external libraries, to solve common business problems. Find out how you can build custom web services with ASP.NET Web API more efficiently than ever.What you’ll learnBuild stable, robust ASP.NET Web API solutions on top of the ASP.NET runtime, as well as outside of IIS.Take advantage of HTTP as a true application protocol, by embracing ASP.NET Web API\u0027s rich HTTP programming model.Explore the power of the OWIN pipeline.Learn how to customize and configure every aspect of ASP.NET Web API, to suit your business needs and requirements.Benefit from unit testing your Web API services, routing and components, as well as integration testing of the entire Web API solution.Discover the secrets of building loosely coupled, reusable Web API components and extensions.Integrate a realtime component into your Web API.\n\nWho this book is for      \n\n     ASP.NET Web API 2 Recipes is for application developers who are creating line-of-business applications using the .NET Framework 4.5, with Visual Studio 2012 or Visual Studio 2013. Experience with ASP.NET Web API is not assumed, but you\u0027ll have experience building ASP.NET applications and working with HTTP APIs.           Table of Contents\n\nChapter 1: ASP.NET Web API in ASP.NET\n\nChapter 2: Hosting ASP.NET Web API outside of IIS\n\nChapter 3: Routing\n\nChapter 4: Content Negotiation and Media Types\n\nChapter 5: Configuration and Customization\n\nChapter 6: Embracing HTTP with ASP.NET Web API\n\nChapter 7: Exceptions, Troubleshooting and Documenting\n\nChapter 8: Cross Domain and Push Communication\n\nChapter 9: Dependency Injection\n\nChapter 10: Securing an ASP.NET Web API Service\n\nChapter 11: Testing Your ASP.NET Web API\n\nChapter 12: OData",
+      "DirectLinkOnWebsite": "http://www.amazon.com/ASP-NET-Web-API-Recipes-Problem-Solution/dp/1430259809%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1430259809",
+      "DisplayTitle": "ASP.NET Web API 2 Re - Filip Wojcieszyn",
+      "ImageUrl": "http://ecx.images-amazon.com/images/I/51R9RxfzrYL._SL160_.jpg",
+      "Isbn": "1430259809",
+      "NumberOfPages": "408",
+      "PublicationDate": "01 Aug 2014",
+      "Publisher": "Apress",
+      "Title": "ASP.NET Web API 2 Recipes: A Problem-Solution Approach"
+    }
+  ]
+}

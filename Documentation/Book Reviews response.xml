@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <GetBookReviewsResponse xmlns="http://tempuri.org/">
+      <GetBookReviewsResult xmlns:a="http://schemas.datacontract.org/2004/07/BookModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:BookReviewContext>
+          <a:BookReviewAggregate>
+            <a:AverageReview>4.1 out of 5</a:AverageReview>
+            <a:FiveStarCount>36419</a:FiveStarCount>
+            <a:FourStarCount>38732</a:FourStarCount>
+            <a:LinkToSite i:nil="true"/>
+            <a:LinkToSiteText i:nil="true"/>
+            <a:OneStarCount>1371</a:OneStarCount>
+            <a:ReviewFromSite>Amazon</a:ReviewFromSite>
+            <a:ThreeStarCount>18852</a:ThreeStarCount>
+            <a:TotalReviewCount>99333</a:TotalReviewCount>
+            <a:TwoStarCount>3959</a:TwoStarCount>
+          </a:BookReviewAggregate>
+          <a:BookReviews>
+            <a:BookReview>
+              <a:AverageReview>4.0 out of 5</a:AverageReview>
+              <a:FiveStarCount>8</a:FiveStarCount>
+              <a:FourStarCount>8</a:FourStarCount>
+              <a:LinkToSite>http://books.google.co.in/books?vid=ISBN0393324826</a:LinkToSite>
+              <a:LinkToSiteText>See more details on Google Books</a:LinkToSiteText>
+              <a:OneStarCount>1</a:OneStarCount>
+              <a:ReviewFromSite>Google</a:ReviewFromSite>
+              <a:ThreeStarCount>3</a:ThreeStarCount>
+              <a:TotalReviewCount>21</a:TotalReviewCount>
+              <a:TwoStarCount>1</a:TwoStarCount>
+            </a:BookReview>
+            <a:BookReview>
+              <a:AverageReview>4.0 out of 5</a:AverageReview>
+              <a:FiveStarCount>34834</a:FiveStarCount>
+              <a:FourStarCount>37421</a:FourStarCount>
+              <a:LinkToSite>http://www.goodreads.com/book/show/32145.Stiff</a:LinkToSite>
+              <a:LinkToSiteText>See more details on Good Reads</a:LinkToSiteText>
+              <a:OneStarCount>1336</a:OneStarCount>
+              <a:ReviewFromSite>GoodReads</a:ReviewFromSite>
+              <a:ThreeStarCount>18417</a:ThreeStarCount>
+              <a:TotalReviewCount>95882</a:TotalReviewCount>
+              <a:TwoStarCount>3874</a:TwoStarCount>
+            </a:BookReview>
+            <a:BookReview>
+              <a:AverageReview>4.4 out of 5</a:AverageReview>
+              <a:FiveStarCount>771</a:FiveStarCount>
+              <a:FourStarCount>277</a:FourStarCount>
+              <a:LinkToSite>http://www.amazon.com/Stiff-Curious-Lives-Human-Cadavers/dp/0393324826%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0393324826</a:LinkToSite>
+              <a:LinkToSiteText>Buy from Amazon</a:LinkToSiteText>
+              <a:OneStarCount>24</a:OneStarCount>
+              <a:ReviewFromSite>Amazon</a:ReviewFromSite>
+              <a:ThreeStarCount>96</a:ThreeStarCount>
+              <a:TotalReviewCount>1204</a:TotalReviewCount>
+              <a:TwoStarCount>36</a:TwoStarCount>
+            </a:BookReview>
+            <a:BookReview>
+              <a:AverageReview>4.2 out of 5</a:AverageReview>
+              <a:FiveStarCount>806</a:FiveStarCount>
+              <a:FourStarCount>1026</a:FourStarCount>
+              <a:LinkToSite>http://www.librarything.com/work/8304</a:LinkToSite>
+              <a:LinkToSiteText>See more details on Library Thing</a:LinkToSiteText>
+              <a:OneStarCount>10</a:OneStarCount>
+              <a:ReviewFromSite>LibraryThing</a:ReviewFromSite>
+              <a:ThreeStarCount>336</a:ThreeStarCount>
+              <a:TotalReviewCount>2226</a:TotalReviewCount>
+              <a:TwoStarCount>48</a:TwoStarCount>
+            </a:BookReview>
+          </a:BookReviews>
+          <a:NoReviewsFoundText/>
+          <a:Observations xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <b:string>Most reviews for this book (39%) are 4 star</b:string>
+            <b:string>4 and 5 star reviews account for 76% of the overall reviews</b:string>
+            <b:string>1 and 2 star reviews account for 5% of the overall reviews</b:string>
+          </a:Observations>
+        </a:BookReviewContext>
+      </GetBookReviewsResult>
+    </GetBookReviewsResponse>
+  </s:Body>
+</s:Envelope>

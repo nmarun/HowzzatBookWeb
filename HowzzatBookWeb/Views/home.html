@@ -1,0 +1,52 @@
+﻿<div class="row input-top visible-xs">
+    <div class="col-xs-12">
+        <div class="input-group">
+            <input type="text" ng-model="userInput" class="form-control" placeholder="{{searchByText}}" ng-enter="search()">
+            <span class="input-group-btn">
+                <button class="btn btn-default" type="button" ng-click="search()">
+                    <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm-4 text-center bottom-offset-small">
+        <div class="item" ng-click="highlight('title')">
+            <div class="glyphicon glyphicon-book icon" aria-hidden="true"></div>
+            <div class="title">
+                Search by Title
+            </div>
+        </div>
+    </div>
+
+    <div class="col-sm-4 text-center bottom-offset-small">
+        <div class="item outline" ng-click="highlight('author')">
+            <div class="glyphicon glyphicon-user icon" aria-hidden="true"></div>
+            <div class="title">
+                Search by Author
+            </div>
+        </div>
+    </div>
+
+    <div class="col-sm-4 text-center bottom-offset-small">
+        <div class="item outline" ng-click="highlight('amazon')">
+            <div class="glyphicon glyphicon-star icon" aria-hidden="true"></div>
+            <div class="title">
+                Amazon Bestsellers
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row input-bottom hidden-xs">
+    <div class="col-xs-12">
+        <div class="input-group">
+            <input type="text" ng-model="userInput" class="form-control" placeholder="{{searchByText}}" ng-enter="search()">
+            <span class="input-group-btn">
+                <button class="btn btn-default" type="button" ng-click="search()">
+                    <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                </button>
+            </span>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <SearchMatchingBookTitles xmlns="http://tempuri.org/">
+      <matchingBookTitlesRequest xmlns:a="http://schemas.datacontract.org/2004/07/BookModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:TitleToBeMatched>cosmos</a:TitleToBeMatched>
+      </matchingBookTitlesRequest>
+    </SearchMatchingBookTitles>
+  </s:Body>
+</s:Envelope>
+
+beforeSend: function (xhr) {
+    xhr.setRequestHeader("SOAPAction", "http://tempuri.org/IBookReviewService/SearchMatchingBookTitles");
+},

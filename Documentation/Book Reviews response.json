@@ -1,0 +1,95 @@
+//http://localhost:36694/getbookreviews?isbn=0345539435&reviewUrl=http%3A%2F%2Fwww.amazon.com%2Freviews%2Fiframe%3Fakid%3DAKIAJRSCJTGRK2E2CTRQ%26alinkCode%3Dsp1%26asin%3D0345539435%26atag%3Dbookreview02a-20%26exp%3D2015-08-30T14%253A13%253A41Z%26v%3D2%26sig%3D5ifCxnQUiKL5uqRvy0DNFG7E2Au25AqevuliBE0fT64%253D&siteUrl=http%3A%2F%2Fwww.amazon.com%2FCosmos-Carl-Sagan%2Fdp%2F0345539435%253FSubscriptionId%253DAKIAJRSCJTGRK2E2CTRQ%2526tag%253Dbookreview02a-20%2526linkCode%253Dsp1%2526camp%253D2025%2526creative%253D165953%2526creativeASIN%253D0345539435
+
+{
+  "ExtensionData": {
+    
+  },
+  "BookReviewContext": {
+    "ExtensionData": {
+      
+    },
+    "BookReviewAggregate": {
+      "ExtensionData": {
+        
+      },
+      "AverageReview": "4.4 out of 5",
+      "FiveStarCount": 31232,
+      "FourStarCount": 16370,
+      "LinkToSite": null,
+      "LinkToSiteText": null,
+      "OneStarCount": 726,
+      "ReviewFromSite": 0,
+      "ThreeStarCount": 6200,
+      "TotalReviewCount": 55732,
+      "TwoStarCount": 1204
+    },
+    "BookReviews": [
+      {
+        "ExtensionData": {
+          
+        },
+        "AverageReview": "4.7 out of 5",
+        "FiveStarCount": 463,
+        "FourStarCount": 38,
+        "LinkToSite": "http://www.amazon.com/Cosmos-Carl-Sagan/dp/0345539435%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345539435",
+        "LinkToSiteText": "Buy from Amazon",
+        "OneStarCount": 16,
+        "ReviewFromSite": 0,
+        "ThreeStarCount": 16,
+        "TotalReviewCount": 544,
+        "TwoStarCount": 11
+      },
+      {
+        "ExtensionData": {
+          
+        },
+        "AverageReview": "4.4 out of 5",
+        "FiveStarCount": 30217,
+        "FourStarCount": 16034,
+        "LinkToSite": "http://www.goodreads.com/book/show/17883935-cosmos",
+        "LinkToSiteText": "See more details on Good Reads",
+        "OneStarCount": 705,
+        "ReviewFromSite": 2,
+        "ThreeStarCount": 6093,
+        "TotalReviewCount": 54228,
+        "TwoStarCount": 1179
+      },
+      {
+        "ExtensionData": {
+          
+        },
+        "AverageReview": "4.7 out of 5",
+        "FiveStarCount": 36,
+        "FourStarCount": 3,
+        "LinkToSite": "http://books.google.co.in/books?vid=ISBN0345539435",
+        "LinkToSiteText": "See more details on Google Books",
+        "OneStarCount": 1,
+        "ReviewFromSite": 1,
+        "ThreeStarCount": 2,
+        "TotalReviewCount": 42,
+        "TwoStarCount": 0
+      },
+      {
+        "ExtensionData": {
+          
+        },
+        "AverageReview": "4.4 out of 5",
+        "FiveStarCount": 516,
+        "FourStarCount": 295,
+        "LinkToSite": "http://www.librarything.com/work/20673",
+        "LinkToSiteText": "See more details on Library Thing",
+        "OneStarCount": 4,
+        "ReviewFromSite": 3,
+        "ThreeStarCount": 89,
+        "TotalReviewCount": 918,
+        "TwoStarCount": 14
+      }
+    ],
+    "NoReviewsFoundText": "",
+    "Observations": [
+      "Most reviews for this book (56%) are 5 star",
+      "4 and 5 star reviews account for 85% of the overall reviews",
+      "1 and 2 star reviews account for 3% of the overall reviews"
+    ]
+  }
+}

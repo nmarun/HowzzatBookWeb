@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <SearchMatchingBookTitlesResponse xmlns="http://tempuri.org/">
+      <SearchMatchingBookTitlesResult xmlns:a="http://schemas.datacontract.org/2004/07/BookModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:MatchingBookTitles>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carl Sagan</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0345539435&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=D9q5u%2FFjn1I0q3bcB3SqszcUqnShhYSdWJQM3j3M5s4%3D</a:CustomerReviewUrl>
+            <a:Description>
+              RETURNING TO TELEVISION AS AN ALL-NEW MINISERIES ON FOX
+
+              Cosmos is one of the bestselling science books of all time. In clear-eyed prose, Sagan reveals a jewel-like blue world inhabited by a life form that is just beginning to discover its own identity and to venture into the vast ocean of space. Featuring a new Introduction by Sagan’s collaborator, Ann Druyan, full color illustrations, and a new Foreword by astrophysicist Neil deGrasse Tyson, Cosmos retraces the fourteen billion years of cosmic evolution that have transformed matter into consciousness, exploring such topics as the origin of life, the human brain, Egyptian hieroglyphics, spacecraft missions, the death of the Sun, the evolution of galaxies, and the forces and individuals who helped to shape modern science.
+
+              Praise for Cosmos
+               
+              “Magnificent . . . With a lyrical literary style, and a range that touches almost all aspects of human knowledge, Cosmos often seems too good to be true.”—The Plain Dealer
+               
+              “Sagan is an astronomer with one eye on the stars, another on history, and a third—his mind’s—on the human condition.”—Newsday
+               
+              “Brilliant in its scope and provocative in its suggestions . . . shimmers with a sense of wonder.”—The Miami Herald
+               
+              “Sagan dazzles the mind with the miracle of our survival, framed by the stately galaxies of space.”—Cosmopolitan
+               
+              “Enticing . . . iridescent . . . imaginatively illustrated.”—The New York Times Book Review
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Cosmos-Carl-Sagan/dp/0345539435%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0345539435</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Cosmos - Carl Sagan</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/514WI52JSlL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0345539435</a:Isbn>
+            <a:NumberOfPages>432</a:NumberOfPages>
+            <a:PublicationDate>10 Dec 2013</a:PublicationDate>
+            <a:Publisher>Ballantine Books</a:Publisher>
+            <a:Title>Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Leonard Mlodinow</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0307908232&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=tGTJKSXMRP8RCKFmtHn0SCWFPiNTcUjqQlzjp112zAo%3D</a:CustomerReviewUrl>
+            <a:Description>
+              A few million years ago, our ancestors came down from the trees and began to stand upright, freeing our hands to create tools and our minds to grapple with the world around us.
+               
+              Leonard Mlodinow takes us on a passionate and inspiring tour through the exciting history of human progress and the key events in the development of science. In the process, he presents a fascinating new look at the unique characteristics of our species and our society that helped propel us from stone tools to written language and through the birth of chemistry, biology, and modern physics to today’s technological world.
+               
+              Along the way he explores the cultural conditions that influenced scientific thought through the ages and the colorful personalities of some of the great philosophers, scientists, and thinkers: Galileo, who preferred painting and poetry to medicine and dropped out of university; Isaac Newton, who stuck needlelike bodkins into his eyes to better understand changes in light and color; and Antoine Lavoisier, who drank nothing but milk for two weeks to examine its effects on his body. Charles Darwin, Albert Einstein, Werner Heisenberg, and many lesser-known but equally brilliant minds also populate these pages, each of their stories showing how much of human achievement can be attributed to the stubborn pursuit of simple questions (why? how?), bravely asked.
+               
+              The Upright Thinkers is a book for science lovers and for anyone interested in creative thinking and in our ongoing quest to understand our world. At once deeply informed, accessible, and infused with the author’s trademark wit, this insightful work is a stunning tribute to humanity’s intellectual curiosity.
+               
+              (With black-and-white illustrations throughout.)
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Upright-Thinkers-Journey-Understanding/dp/0307908232%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0307908232</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Upright Thinkers - Leonard Mlodinow</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/41ye7vpSseL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0307908232</a:Isbn>
+            <a:NumberOfPages>352</a:NumberOfPages>
+            <a:PublicationDate>05 May 2015</a:PublicationDate>
+            <a:Publisher>Pantheon</a:Publisher>
+            <a:Title>The Upright Thinkers: The Human Journey from Living in Trees to Understanding the Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Jay M. Pasachoff</b:string>
+              <b:string>Alex Filippenko</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=110768756X&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=pv94DXW4Dzgp6lIy3DGMt48tK%2FX7Tkl71vFRGtxKdTo%3D</a:CustomerReviewUrl>
+            <a:Description>An exciting introduction to astronomy, the fourth edition of this book uses recent discoveries and stunning photography to inspire non-science majors about the universe and science. Written by two highly experienced and engaging instructors, each chapter has been fully updated, with more than 200 new images throughout, including recent images from space missions and the world's best observatories. Redesigned, streamlined pages highlight the breathtaking imagery.    The text is organized as a series of stories, each presenting the history of the field, the observations made and how they fit within the process of science, our current understanding, and what future observations are planned. Math is provided in boxes and easily read around, making the book suitable for courses taking either mathematical or qualitative approaches. New discussion questions encourage students to think widely about astronomy and the role science plays in our everyday lives and podcasts for each chapter aid studying and comprehension.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Cosmos-Astronomy-New-Millennium/dp/110768756X%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D110768756X</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Cosmos: Astronom - Jay M. Pasachoff, Alex Filippenko</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51xHBA805lL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>110768756X</a:Isbn>
+            <a:NumberOfPages>619</a:NumberOfPages>
+            <a:PublicationDate>12 Aug 2013</a:PublicationDate>
+            <a:Publisher>Cambridge University Press</a:Publisher>
+            <a:Title>The Cosmos: Astronomy in the New Millennium</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Brian Greene</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0375727205&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=%2Fo9m6BD6TiXrIynPKgykUjYfkX45MDUvgvBlpgrPXDQ%3D</a:CustomerReviewUrl>
+            <a:Description>
+              From  Brian Greene, one of the world’s leading physicists and author the Pulitzer  Prize finalist The Elegant  Universe, comes a grand tour of the universe that makes us look at  reality in a completely different way.
+
+              Space and time form the very  fabric of the cosmos. Yet they remain among the most mysterious of concepts. Is  space an entity? Why does time have a direction? Could the universe exist  without space and time? Can we travel to the past? Greene has set himself a  daunting task: to explain non-intuitive, mathematical concepts like String  Theory, the Heisenberg Uncertainty Principle, and Inflationary Cosmology with  analogies drawn from common experience. From Newton’s unchanging realm in which  space and time are absolute, to Einstein’s fluid conception of spacetime, to  quantum mechanics’ entangled arena where vastly distant objects can  instantaneously coordinate their behavior, Greene takes us all, regardless of  our scientific backgrounds, on an irresistible and revelatory journey to the new  layers of reality that modern physics has discovered lying just beneath the  surface of our everyday world.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Fabric-Cosmos-Texture-Reality/dp/0375727205%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0375727205</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Fabric of the Co - Brian Greene</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/514MngBvURL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0375727205</a:Isbn>
+            <a:NumberOfPages>592</a:NumberOfPages>
+            <a:PublicationDate>08 Feb 2005</a:PublicationDate>
+            <a:Publisher>Vintage</a:Publisher>
+            <a:Title>The Fabric of the Cosmos: Space, Time, and the Texture of Reality</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Thomas Nagel</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0199919755&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=jDBcHdUqKSpRkKAziGlkTcQ0LXPg2LlpopCe7K25Qwc%3D</a:CustomerReviewUrl>
+            <a:Description>
+              The modern materialist approach to life has conspicuously failed to explain such central mind-related features of our world as consciousness, intentionality, meaning, and value. This failure to account for something so integral to nature as mind, argues philosopher Thomas Nagel, is a major problem, threatening to unravel the entire naturalistic world picture, extending to biology, evolutionary theory, and cosmology.
+
+              Since minds are features of biological systems that have developed through evolution, the standard materialist version of evolutionary biology is fundamentally incomplete.  And the cosmological history that led to the origin of life and the coming into existence of the conditions for evolution cannot be a merely materialist history, either.  An adequate conception of nature would have to explain the appearance in the universe of materially irreducible conscious minds, as such.
+
+              Nagel's skepticism is not based on religious belief or on a belief in any definite alternative. In Mind and Cosmos, he does suggest that if the materialist account is wrong,  then principles of a different kind may also be at work in the history of nature, principles of the growth of order that are in their logical form teleological rather than mechanistic.
+
+              In spite of the great achievements of the physical sciences, reductive materialism is a world view ripe for displacement. Nagel shows that to recognize its limits is the first step in looking for alternatives, or at least in being open to their possibility.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Mind-Cosmos-Materialist-Neo-Darwinian-Conception/dp/0199919755%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0199919755</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Mind and Cosmos: Why - Thomas Nagel</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/41dvfCkcIPL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0199919755</a:Isbn>
+            <a:NumberOfPages>144</a:NumberOfPages>
+            <a:PublicationDate>26 Sep 2012</a:PublicationDate>
+            <a:Publisher>Oxford University Press</a:Publisher>
+            <a:Title>Mind and Cosmos: Why the Materialist Neo-Darwinian Conception of Nature Is Almost Certainly False</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Brian Greene</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=0307278123&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=wy3BtkS0yLUyNTr5t32pRDpZQ1gIjpvy89SmyYzIKVQ%3D</a:CustomerReviewUrl>
+            <a:Description>
+
+              The bestselling author of The Elegant Universe and The Fabric of the Cosmos tackles perhaps the most mind-bending question in modern physics and cosmology: Is our universe the only universe?
+
+              There was a time when "universe" meant all there is. Everything. Yet, a number of theories are converging on the possibility that our universe may be but one among many parallel universes populating a vast multiverse. Here, Briane Greene, one of our foremost physicists and science writers, takes us on a breathtaking journey to a multiverse comprising an endless series of big bangs, a multiverse with duplicates of every one of us, a multiverse populated by vast sheets of spacetime, a multiverse in which all we consider real are holographic illusions, and even a multiverse made purely of math--and reveals the reality hidden within each.
+
+              Using his trademark wit and precision, Greene presents a thrilling survey of cutting-edge physics and confronts the inevitable question: How can fundamental science progress if great swaths of reality lie beyond our reach? The Hidden Reality is a remarkable adventure through a world more vast and strange than anything we could have imagined.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Hidden-Reality-Parallel-Universes/dp/0307278123%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D0307278123</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Hidden Reality:  - Brian Greene</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51Q%2Byi1oj0L._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>0307278123</a:Isbn>
+            <a:NumberOfPages>464</a:NumberOfPages>
+            <a:PublicationDate>01 Nov 2011</a:PublicationDate>
+            <a:Publisher>Vintage</a:Publisher>
+            <a:Title>The Hidden Reality: Parallel Universes and the Deep Laws of the Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Carlo Ginzburg</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=1421409887&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=CU3Mf0%2Fc7D7hSMH9Fc%2BdoicXMEEWWFyF8Zj8zQSjNlY%3D</a:CustomerReviewUrl>
+            <a:Description> The Cheese and the Worms is an incisive study of popular culture in the sixteenth century as seen through the eyes of one man, the miller known as Menocchio, who was accused of heresy during the Inquisition and sentenced to death. Carlo Ginzburg uses the trial records to illustrate the religious and social conflicts of the society Menocchio lived in. For a common miller, Menocchio was surprisingly literate. In his trial testimony he made references to more than a dozen books, including the Bible, Boccaccio's  Decameron, Mandeville's  Travels, and a "mysterious" book that may have been the Koran. And what he read he recast in terms familiar to him, as in his own version of the creation: "All was chaos, that is earth, air, water, and fire were mixed together; and of that bulk a mass formed?just as cheese is made out of milk?and worms appeared in it, and these were the angels."Ginzburg’s influential book has been widely regarded as an early example of the analytic, case-oriented approach known as microhistory. In a thoughtful new preface, Ginzburg offers his own corollary to Menocchio’s story as he considers the discrepancy between the intentions of the writer and what gets written. The Italian miller’s story and Ginzburg’s work continue to resonate with modern readers because they focus on how oral and written culture are inextricably linked. Menocchio’s 500-year-old challenge to authority remains evocative and vital today.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Cheese-Worms-Cosmos-Sixteenth-Century/dp/1421409887%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1421409887</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Cheese and the W - Carlo Ginzburg</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51xbHfgKUFL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>1421409887</a:Isbn>
+            <a:NumberOfPages>224</a:NumberOfPages>
+            <a:PublicationDate>04 Sep 2013</a:PublicationDate>
+            <a:Publisher>Johns Hopkins University Press</a:Publisher>
+            <a:Title>The Cheese and the Worms: The Cosmos of a Sixteenth-Century Miller</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Stephanie Roth Sisson</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=1596439602&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=f1fQA0lagxykqDpRVyCa%2B%2B8gUp5pXKh407iQOkVJ70w%3D</a:CustomerReviewUrl>
+            <a:Description>
+
+              For every child who has ever looked up at the stars and asked, "What are they?" comes the story of a curious boy who never stopped wondering: Carl Sagan.
+
+              When Carl Sagan was a young boy he went to the 1939 World's Fair and his life was changed forever. From that day on he never stopped marveling at the universe and seeking to understand it better. Star Stuff follows Carl from his days star gazing from the bedroom window of his Brooklyn apartment, through his love of speculative science fiction novels, to his work as an internationally renowned scientist who worked on the Voyager missions exploring the farthest reaches of space. This book introduces the beloved man who brought the mystery of the cosmos into homes across America to a new generation of dreamers and star gazers.
+            </a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Star-Stuff-Sagan-Mysteries-Cosmos/dp/1596439602%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1596439602</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Star Stuff: Carl Sag - Stephanie Roth Sisson</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51reVgHyoyL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>1596439602</a:Isbn>
+            <a:NumberOfPages>40</a:NumberOfPages>
+            <a:PublicationDate>14 Oct 2014</a:PublicationDate>
+            <a:Publisher>Roaring Brook Press</a:Publisher>
+            <a:Title>Star Stuff: Carl Sagan and the Mysteries of the Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>Michio Kaku</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl>http://www.amazon.com/reviews/iframe?akid=AKIAJRSCJTGRK2E2CTRQ&amp;alinkCode=sp1&amp;asin=1400033721&amp;atag=bookreview02a-20&amp;exp=2015-08-20T14%3A51%3A30Z&amp;v=2&amp;sig=4gY3fkZeemwOkZgIsPhIc9cRVWjk83nvnkZQClA%2B0NA%3D</a:CustomerReviewUrl>
+            <a:Description>In this thrilling journey into the mysteries of our cosmos, bestselling author Michio Kaku takes us on a dizzying ride to explore black holes and time machines, multidimensional space and, most tantalizing of all, the possibility that parallel universes may lay alongside our own. Kaku skillfully guides us through the latest innovations in string theory and its latest iteration, M-theory, which posits that our universe may be just one in an endless multiverse, a singular bubble floating in a sea of infinite bubble universes.  If  M-theory is proven correct, we may perhaps finally find answer to the question, “What happened before the big bang?”  This is an exciting and unforgettable introduction into the new cutting-edge theories of physics and cosmology from one of the pre-eminent voices in the field.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/Parallel-Worlds-Journey-Creation-Dimensions/dp/1400033721%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1400033721</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>Parallel Worlds: A J - Michio Kaku</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/51NaGS1takL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>1400033721</a:Isbn>
+            <a:NumberOfPages>448</a:NumberOfPages>
+            <a:PublicationDate>14 Feb 2006</a:PublicationDate>
+            <a:Publisher>Anchor</a:Publisher>
+            <a:Title>Parallel Worlds: A Journey Through Creation, Higher Dimensions, and the Future of the Cosmos</a:Title>
+          </a:Book>
+          <a:Book>
+            <a:Authors xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+              <b:string>David H. Devorkin</b:string>
+              <b:string>Robert W. Smith</b:string>
+            </a:Authors>
+            <a:CustomerReviewUrl/>
+            <a:Description>To celebrate NASA’s Hubble Space Telescope and its 25 years of accomplishments, let The Hubble Cosmos fill your mind with big ideas, brilliant imagery, and a new understanding of the universe in which we live. Relive key moments in the monumental Hubble story, from launch through major new instrumentation to the promise of discoveries to come. With more than 150 photographs including Hubble All-Stars—the most famous of all the noteworthy images—The Hubble Cosmos shows how this telescope is revolutionizing our understanding of the universe.</a:Description>
+            <a:DirectLinkOnWebsite>http://www.amazon.com/The-Hubble-Cosmos-Years-Vistas/dp/1426215576%3FSubscriptionId%3DAKIAJRSCJTGRK2E2CTRQ%26tag%3Dbookreview02a-20%26linkCode%3Dsp1%26camp%3D2025%26creative%3D165953%26creativeASIN%3D1426215576</a:DirectLinkOnWebsite>
+            <a:DisplayTitle>The Hubble Cosmos: 2 - David H. Devorkin, Robert W. Smith</a:DisplayTitle>
+            <a:ImageUrl>http://ecx.images-amazon.com/images/I/512RcOgUmLL._SL160_.jpg</a:ImageUrl>
+            <a:Isbn>1426215576</a:Isbn>
+            <a:NumberOfPages>224</a:NumberOfPages>
+            <a:PublicationDate>06 Oct 2015</a:PublicationDate>
+            <a:Publisher>National Geographic</a:Publisher>
+            <a:Title>The Hubble Cosmos: 25 Years of New Vistas in Space</a:Title>
+          </a:Book>
+        </a:MatchingBookTitles>
+      </SearchMatchingBookTitlesResult>
+    </SearchMatchingBookTitlesResponse>
+  </s:Body>
+</s:Envelope>

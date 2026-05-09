@@ -1,0 +1,134 @@
+﻿<div class="row">
+    <article class="error col-xs-12 bottom-offset-small" ng-show="searchResult.ErrorMessage.length>0">
+        <span class="glyphicon glyphicon-exclamation-sign icon-medium " aria-hidden="true"></span> {{searchResult.ErrorMessage}}
+    </article>
+    <article class="search-results" ng-show="searchResult.ErrorMessage.length==0">
+        <h4 class="row">{{searchResult.matchesBy}}</h4>
+        <div class="search-results-md hidden-sm hidden-xs">
+            <div class="row bottom-offset-small top-offset-small" ng-repeat="book in searchResult.books">
+                <div ng-if="$index%3 ==0">
+                    <div ng-if="searchResult.books[$index+0]">
+                        <a ng-click="getRatings(searchResult.books[$index+0])">
+                            <div class="col-md-4 padding-left-right-zero search-result">
+                                <div class="col-xs-4 padding-right-zero">
+                                    <img ng-src="{{searchResult.books[$index+0].LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                                </div>
+                                <div class="col-xs-8">
+                                    <div class="book-title bottom-offset-mini text-default">
+                                        <strong>{{searchResult.books[$index+0].Title}}</strong>
+                                    </div>
+                                    <div class="author bottom-offset-mini text-default">{{searchResult.books[$index+0].AuthorsCsl}}</div>
+                                    <div class="pub-date text-default">
+                                        Publication date: {{searchResult.books[$index+0].PublicationDate}}
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div ng-if="searchResult.books[$index+1]">
+                        <a ng-click="getRatings(searchResult.books[$index+1])">
+                            <div class="col-md-4 padding-left-right-zero search-result">
+                                <div class="col-xs-4 padding-right-zero">
+                                    <img ng-src="{{searchResult.books[$index+1].LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                                </div>
+                                <div class="col-xs-8">
+                                    <div class="book-title bottom-offset-mini text-default">
+                                        <strong>{{searchResult.books[$index+1].Title}}</strong>
+                                    </div>
+                                    <div class="author bottom-offset-mini text-default">{{searchResult.books[$index+1].AuthorsCsl}}</div>
+                                    <div class="pub-date text-default">
+                                        Publication date: {{searchResult.books[$index+1].PublicationDate}}
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div ng-if="searchResult.books[$index+2]">
+                        <a ng-click="getRatings(searchResult.books[$index+2])">
+                            <div class="col-md-4 padding-left-right-zero search-result">
+                                <div class="col-xs-4 padding-right-zero">
+                                    <img ng-src="{{searchResult.books[$index+2].LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                                </div>
+                                <div class="col-xs-8">
+                                    <div class="book-title bottom-offset-mini text-default">
+                                        <strong>{{searchResult.books[$index+2].Title}}</strong>
+                                    </div>
+                                    <div class="author bottom-offset-mini text-default">{{searchResult.books[$index+2].AuthorsCsl}}</div>
+                                    <div class="pub-date text-default">
+                                        Publication date: {{searchResult.books[$index+2].PublicationDate}}
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="search-results-sm visible-sm">
+            <div class="row bottom-offset-small top-offset-small" ng-repeat="book in searchResult.books">
+                <div ng-if="$index%2 == 0">
+                    <div ng-if="searchResult.books[$index+0]">
+                        <a ng-click="getRatings(searchResult.books[$index+0])">
+                            <div class="col-sm-6 padding-left-right-zero search-result">
+                                <div class="col-xs-4 padding-right-zero">
+                                    <img ng-src="{{searchResult.books[$index+0].LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                                </div>
+                                <div class="col-xs-8">
+                                    <div class="book-title bottom-offset-mini text-default">
+                                        <strong>{{searchResult.books[$index+0].Title}}</strong>
+                                    </div>
+                                    <div class="author bottom-offset-mini text-default">{{searchResult.books[$index+0].AuthorsCsl}}</div>
+                                    <div class="pub-date text-default">
+                                        Publication date: {{searchResult.books[$index+0].PublicationDate}}
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div ng-if="searchResult.books[$index+1]">
+                        <a ng-click="getRatings(searchResult.books[$index+1])">
+                            <div class="col-sm-6 padding-left-right-zero search-result">
+                                <div class="col-xs-4 padding-right-zero">
+                                    <img ng-src="{{searchResult.books[$index+1].LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                                </div>
+                                <div class="col-xs-8">
+                                    <div class="book-title bottom-offset-mini text-default">
+                                        <strong>{{searchResult.books[$index+1].Title}}</strong>
+                                    </div>
+                                    <div class="author bottom-offset-mini text-default">{{searchResult.books[$index+1].AuthorsCsl}}</div>
+                                    <div class="pub-date text-default">
+                                        Publication date: {{searchResult.books[$index+1].PublicationDate}}
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="search-results-xs visible-xs">
+            <div class="row bottom-offset-small top-offset-small" ng-repeat="book in searchResult.books">
+                <a ng-click="getRatings(book)">
+                    <div class="row search-result">
+                        <div class="col-xs-12 padding-left-right-zero bottom-offset-small">
+                            <div class="col-xs-4 padding-right-zero">
+                                <img ng-src="{{book.LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                            </div>
+                            <div class="col-xs-8">
+                                <div class="book-title bottom-offset-mini text-default">
+                                    <strong>{{book.Title}}</strong>
+                                </div>
+                                <div class="author text-default">{{book.AuthorsCsl}}</div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 bottom-offset-small">
+                            <div class="pub-date text-default">
+                                Publication date: {{book.PublicationDate}}
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </article>
+</div>

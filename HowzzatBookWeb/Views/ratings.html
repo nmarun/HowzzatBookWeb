@@ -1,0 +1,557 @@
+﻿
+<div class="ratings-md hidden-sm hidden-xs">
+    <div class="row bottom-offset-small top-offset-small">
+        <div class="col-md-4 padding-left-right-zero book">
+            <div class="row">
+                <div class="col-xs-4 padding-right-zero">
+                    <img src="{{SelectedBook.LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                </div>
+                <div class="col-xs-8">
+                    <div class="book-title bottom-offset-mini">
+                        <strong>{{SelectedBook.Title}}</strong>
+                    </div>
+                    <div class="authors bottom-offset-small" ng-repeat="author in SelectedBook.Authors">
+                        <div class="author">
+                            <span class="glyphicon glyphicon-user icon-small" aria-hidden="true"></span>
+                            <a ng-href="#!/searchresults/author/{{author}}" class="highlighted-link">{{author}}</a>
+                        </div>
+                    </div>
+                    <div class="publisher">
+                        Publisher: {{SelectedBook.Publisher}}
+                    </div>
+                    <div class="pub-date">
+                        Publication date: {{SelectedBook.PublicationDate}}
+                    </div>
+                    <div class="isbn top-offset-mini">
+                        ISBN: {{SelectedBook.Isbn}}
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 padding-left-right-zero rating-summary" ng-show="ShowRatings">
+            <div class="section-head">Rating Summary</div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row text-center">
+                <strong>{{BookReviewAggregate.AverageReview}}</strong>
+            </div>
+            <div class="row text-center">
+                <strong>Total: {{BookReviewAggregate.TotalReviewCount}} reviews</strong>
+            </div>
+        </div>
+        <div class="col-md-4 padding-left-right-zero observation" ng-show="ShowRatings">
+            <div class="section-head">In words...</div>
+            <ul>
+                <li ng-repeat="item in Observation">{{item}}</li>
+            </ul>
+        </div>
+    </div>
+    <div class="row bottom-offset-small" ng-repeat="bookReview in BookReviews" ng-show="ShowRatings">
+        <div ng-if="$index%3 ==0">
+            <div ng-if="BookReviews[$index+0]">
+                <div class="col-md-4 rating-summary">
+                    <div class="section-head">{{BookReviews[$index+0].ReviewFromSiteText}}</div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].FiveStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].FiveStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].FourStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].FourStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].ThreeStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].ThreeStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].TwoStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].TwoStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].OneStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].OneStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row text-center">
+                        {{BookReviews[$index+0].AverageReview}}
+                    </div>
+                    <div class="row text-center">
+                        Total: {{BookReviews[$index+0].TotalReviewCount}} reviews
+                    </div>
+                    <div class="row top-offset-mini" ng-class="{emphasize: BookReviews[$index+0].ReviewFromSite == 0}">
+                        <a href="{{BookReviews[$index+0].LinkToSite}}" class="highlighted-link">{{BookReviews[$index+0].LinkToSiteText}} ></a>
+                    </div>
+                </div>
+            </div>
+            <div ng-if="BookReviews[$index+1]">
+                <div class="col-md-4 rating-summary">
+                    <div class="section-head">{{BookReviews[$index+1].ReviewFromSiteText}}</div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].FiveStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].FiveStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].FourStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].FourStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].ThreeStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].ThreeStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].TwoStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].TwoStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].OneStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].OneStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row text-center">
+                        {{BookReviews[$index+1].AverageReview}}
+                    </div>
+                    <div class="row text-center">
+                        Total: {{BookReviews[$index+1].TotalReviewCount}} reviews
+                    </div>
+                    <div class="row top-offset-mini">
+                        <a href="{{BookReviews[$index+1].LinkToSite}}" class="highlighted-link">{{BookReviews[$index+1].LinkToSiteText}} ></a>
+                    </div>
+                </div>
+            </div>
+            <div ng-if="BookReviews[$index+2]">
+                <div class="col-md-4 rating-summary">
+                    <div class="section-head">{{BookReviews[$index+2].ReviewFromSiteText}}</div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+2].FiveStarCount, BookReviews[$index+2].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+2].FiveStarCount, BookReviews[$index+2].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+2].FourStarCount, BookReviews[$index+2].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+2].FourStarCount, BookReviews[$index+2].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+2].ThreeStarCount, BookReviews[$index+2].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+2].ThreeStarCount, BookReviews[$index+2].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+2].TwoStarCount, BookReviews[$index+2].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+2].TwoStarCount, BookReviews[$index+2].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+2].OneStarCount, BookReviews[$index+2].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+2].OneStarCount, BookReviews[$index+2].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row text-center">
+                        {{BookReviews[$index+2].AverageReview}}
+                    </div>
+                    <div class="row text-center">
+                        Total: {{BookReviews[$index+2].TotalReviewCount}} reviews
+                    </div>
+                    <div class="row top-offset-mini">
+                        <a href="{{BookReviews[$index+2].LinkToSite}}" class="highlighted-link">{{BookReviews[$index+2].LinkToSiteText}} ></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="ratings-sm visible-sm">
+    <div class="row bottom-offset-small top-offset-small">
+        <div class="col-sm-6 padding-left-right-zero book">
+            <div class="row">
+                <div class="col-xs-4 padding-right-zero">
+                    <img src="{{SelectedBook.LargeImageUrl}}" alt="image" class="width-100-pcnt" />
+                </div>
+                <div class="col-xs-8">
+                    <div class="book-title bottom-offset-mini">
+                        <strong>{{SelectedBook.Title}}</strong>
+                    </div>
+                    <div class="authors bottom-offset-small" ng-repeat="author in SelectedBook.Authors">
+                        <div class="author">
+                            <span class="glyphicon glyphicon-user icon-small" aria-hidden="true"></span>
+                            <a ng-href="#!/searchresults/author/{{author}}" class="highlighted-link">{{author}}</a>
+                        </div>
+                    </div>
+                    <div class="publisher">
+                        Publisher: {{SelectedBook.Publisher}}
+                    </div>
+                    <div class="pub-date">
+                        Publication date: {{SelectedBook.PublicationDate}}
+                    </div>
+                    <div class="isbn top-offset-mini">
+                        ISBN: {{SelectedBook.Isbn}}
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 padding-left-right-zero rating-summary" ng-show="ShowRatings">
+            <div class="section-head">Rating Summary</div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row text-center">
+                <strong>{{BookReviewAggregate.AverageReview}}</strong>
+            </div>
+            <div class="row text-center">
+                <strong>Total: {{BookReviewAggregate.TotalReviewCount}} reviews</strong>
+            </div>
+        </div>
+    </div>
+    <div class="row bottom-offset-small top-offset-small" ng-show="ShowRatings">
+        <div class="col-sm-12 observation">
+            <div class="section-head">In words...</div>
+            <ul>
+                <li ng-repeat="item in Observation">{{item}}</li>
+            </ul>
+        </div>
+    </div>
+    <div class="row bottom-offset-small" ng-repeat="bookReview in BookReviews" ng-show="ShowRatings">
+        <div ng-if="$index%2 ==0">
+            <div ng-if="BookReviews[$index+0]">
+                <div class="col-sm-6 rating-summary">
+                    <div class="section-head">{{BookReviews[$index+0].ReviewFromSiteText}}</div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].FiveStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].FiveStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].FourStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].FourStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].ThreeStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].ThreeStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].TwoStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].TwoStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+0].OneStarCount, BookReviews[$index+0].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+0].OneStarCount, BookReviews[$index+0].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row text-center">
+                        {{BookReviews[$index+0].AverageReview}}
+                    </div>
+                    <div class="row text-center">
+                        Total: {{BookReviews[$index+0].TotalReviewCount}} reviews
+                    </div>
+                    <div class="row top-offset-mini" ng-class="{emphasize: BookReviews[$index+0].ReviewFromSite == 0}">
+                        <a href="{{BookReviews[$index+0].LinkToSite}}" class="highlighted-link">{{BookReviews[$index+0].LinkToSiteText}} ></a>
+                    </div>
+                </div>
+            </div>
+            <div ng-if="BookReviews[$index+1]">
+                <div class="col-sm-6 rating-summary">
+                    <div class="section-head">{{BookReviews[$index+1].ReviewFromSiteText}}</div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].FiveStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].FiveStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].FourStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].FourStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].ThreeStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].ThreeStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].TwoStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].TwoStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row">
+                        <div class="histoRating col-xs-2 padding-left-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                        <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                            <div class="histoRatingBar" ng-style="getStyle(BookReviews[$index+1].OneStarCount, BookReviews[$index+1].TotalReviewCount)"></div>
+                        </div>
+                        <div class="histoCount col-xs-2">{{getPercentage(BookReviews[$index+1].OneStarCount, BookReviews[$index+1].TotalReviewCount)}}</div>
+                    </div>
+                    <div class="row text-center">
+                        {{BookReviews[$index+1].AverageReview}}
+                    </div>
+                    <div class="row text-center">
+                        Total: {{BookReviews[$index+1].TotalReviewCount}} reviews
+                    </div>
+                    <div class="row top-offset-mini">
+                        <a href="{{BookReviews[$index+1].LinkToSite}}" class="highlighted-link">{{BookReviews[$index+1].LinkToSiteText}} ></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="ratings-xs visible-xs">
+    <div class="row bottom-offset-small top-offset-small">
+        <div class="col-xs-12 padding-left-right-zero book">
+            <div class="row">
+                <div class="col-xs-4 padding-right-zero">
+                    <img src="{{SelectedBook.LargeImageUrl}}" alt="image" class="width-100-pcnt"/>
+                </div>
+                <div class="col-xs-8">
+                    <div class="book-title bottom-offset-mini">
+                        <strong>{{SelectedBook.Title}}</strong>
+                    </div>
+                    <div class="authors bottom-offset-small" ng-repeat="author in SelectedBook.Authors">
+                        <div class="author">
+                            <span class="glyphicon glyphicon-user icon-small" aria-hidden="true"></span>
+                            <a ng-href="#!/searchresults/author/{{author}}" class="highlighted-link">{{author}}</a>
+                        </div>
+                    </div>
+                    <div class="publisher">
+                        Publisher: {{SelectedBook.Publisher}}
+                    </div>
+                    <div class="pub-date">
+                        Publication date: {{SelectedBook.PublicationDate}}
+                    </div>
+                    <div class="isbn top-offset-mini">
+                        ISBN: {{SelectedBook.Isbn}}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row bottom-offset-small" ng-show="ShowRatings">
+        <div class="col-xs-12 rating-summary">
+            <div class="section-head">Rating Summary</div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FiveStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.FourStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.ThreeStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.TwoStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(BookReviewAggregate.OneStarCount, BookReviewAggregate.TotalReviewCount)}}</div>
+            </div>
+            <div class="row text-center">
+                <strong>{{BookReviewAggregate.AverageReview}}</strong>
+            </div>
+            <div class="row text-center">
+                <strong>Total: {{BookReviewAggregate.TotalReviewCount}} reviews</strong>
+            </div>
+        </div>
+    </div>
+    <div class="row bottom-offset-small" ng-show="ShowRatings">
+        <div class="col-xs-12 observation">
+            <div class="section-head">In words...</div>
+            <ul>
+                <li ng-repeat="item in Observation">{{item}}</li>
+            </ul>
+        </div>
+    </div>
+    <div class="row bottom-offset-small" ng-repeat="bookReview in BookReviews" ng-show="ShowRatings">
+        <div class="col-xs-12 rating-summary">
+            <div class="section-head">{{bookReview.ReviewFromSiteText}}</div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">5 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(bookReview.FiveStarCount, bookReview.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(bookReview.FiveStarCount, bookReview.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">4 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(bookReview.FourStarCount, bookReview.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(bookReview.FourStarCount, bookReview.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">3 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(bookReview.ThreeStarCount, bookReview.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(bookReview.ThreeStarCount, bookReview.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">2 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(bookReview.TwoStarCount, bookReview.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(bookReview.TwoStarCount, bookReview.TotalReviewCount)}}</div>
+            </div>
+            <div class="row">
+                <div class="histoRating col-xs-2 padding-left-right-zero">1 <span class="glyphicon glyphicon-star" aria-hidden="true"></span></div>
+                <div class="histoFullBar col-xs-8 padding-left-right-zero">
+                    <div class="histoRatingBar" ng-style="getStyle(bookReview.OneStarCount, bookReview.TotalReviewCount)"></div>
+                </div>
+                <div class="histoCount col-xs-2">{{getPercentage(bookReview.OneStarCount, bookReview.TotalReviewCount)}}</div>
+            </div>
+            <div class="row text-center">
+                {{bookReview.AverageReview}}
+            </div>
+            <div class="row text-center">
+                Total: {{bookReview.TotalReviewCount}} reviews
+            </div>
+            <div class="row top-offset-mini" ng-class="{emphasize: bookReview.ReviewFromSite == 0}">
+                <a href="{{bookReview.LinkToSite}}" class="highlighted-link">{{bookReview.LinkToSiteText}} ></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="error col-xs-12 bottom-offset-small" ng-hide="ShowRatings">
+    <span class="glyphicon glyphicon-exclamation-sign icon-medium " aria-hidden="true"></span> {{ErrorMessage}}
+</div>
